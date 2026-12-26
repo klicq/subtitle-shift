@@ -1,0 +1,7 @@
+1
+00:00:01,000 --> 00:00:02,000
+A door opens.
+
+2
+00:00:05,500 --> 00:00:08,000
+The train leaves the station.
